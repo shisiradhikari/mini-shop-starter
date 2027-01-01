@@ -1,1 +1,1 @@
-TODO - Add your order list and receipt screens here.
+Holds the order list and receipts. Practice samples show until Supabase is connected.

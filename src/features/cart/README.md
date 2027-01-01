@@ -1,1 +1,1 @@
-TODO - Add your cart panel and quantity controls here.
+Holds the cart panel, quantity buttons and totals. The browser saves book IDs and quantities, so a refresh keeps the cart. Log out empties it.

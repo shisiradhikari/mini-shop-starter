@@ -6,7 +6,7 @@ Let the shop owner maintain the catalogue.
 
 ## Screens
 
-Admin product list and add/edit form
+Orders to send, product list and add/edit form, [rentals](rent.md), [reviews](reviews.md) and [dashboard](dashboard.md)
 
 ## Data used
 
@@ -19,6 +19,7 @@ Assign your admin account in Supabase.
 Check the role in database and Storage policies even when the page is hidden.
 Validate image type and size before storing it.
 Convert NPR to whole paisa and reject negative stock.
+Orders are read-only here. Only trusted server code can change them.
 Hide old products by setting active to false.
 
 ## Acceptance checklist

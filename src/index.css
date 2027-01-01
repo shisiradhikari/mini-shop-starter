@@ -1,0 +1,91 @@
+@import 'tailwindcss';
+/* Noto Sans includes Nepali letters. Browsers download only the letters a page uses. */
+@import '@fontsource-variable/noto-sans';
+@import '@fontsource-variable/noto-serif';
+@import '@fontsource-variable/noto-serif-devanagari';
+
+@custom-variant dark (&:is(.dark *));
+
+/* Colours come from docs/STYLE.md. Change them there first. */
+:root,
+.light {
+  color-scheme: light;
+  --radius: 12px;
+  --background: #fdf9f1;
+  --card: #ffffff;
+  --foreground: #1c1917;
+  --card-foreground: var(--foreground);
+  --primary: #9f1239;
+  --primary-foreground: #ffffff;
+  --muted: #f1ebe0;
+  --muted-foreground: #57534e;
+  --border: #78716c;
+  --outline: #e0bec1;
+  --input: var(--border);
+  --ring: var(--primary);
+  --success: #166534;
+  --success-soft: #a6f4b5;
+  --destructive: #991b1b;
+  --destructive-soft: #ffdad6;
+}
+
+.dark {
+  color-scheme: dark;
+  --background: #1c1917;
+  --card: #292524;
+  --foreground: #faf6ee;
+  --primary: #fda4af;
+  --primary-foreground: #4c0519;
+  --muted: #44403c;
+  --muted-foreground: #d6d3d1;
+  --border: #a8a29e;
+  --outline: #78716c;
+  --card-foreground: var(--foreground);
+  --input: var(--border);
+  --ring: var(--primary);
+  --success: #86efac;
+  --success-soft: #14532d;
+  --destructive: #fca5a5;
+  --destructive-soft: #7f1d1d;
+}
+
+@theme inline {
+  --font-serif: 'Noto Serif Variable', 'Noto Serif Devanagari Variable', Georgia, serif;
+  --font-sans: 'Noto Sans Variable', system-ui, sans-serif;
+  --text-3xl: 1.75rem;
+  --text-3xl--line-height: 2.25rem;
+  --radius-lg: var(--radius);
+  --radius-md: calc(var(--radius) - 4px);
+  --color-background: var(--background);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-foreground: var(--foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-border: var(--border);
+  --color-outline: var(--outline);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-success: var(--success);
+  --color-success-soft: var(--success-soft);
+  --color-destructive: var(--destructive);
+  --color-destructive-soft: var(--destructive-soft);
+}
+
+@layer base {
+  html {
+    scroll-padding-top: 5rem;
+  }
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background font-sans text-base text-foreground antialiased;
+  }
+  h1,
+  h2 {
+    @apply font-serif;
+  }
+}

@@ -19,6 +19,15 @@ From step 2 onward, repeat every milestone's checks on a real phone too.
 9. **[Install it like an app (PWA)](features/mobile.md)** - Save the shop to your Home Screen and browse offline.
 10. **[Real app store app with Capacitor](features/mobile.md)** (optional) - Wrap the same build for Android or iOS.
 
+## My extra features
+
+Build these after step 7, one at a time.
+
+- **[Rent](features/rent.md)** - Borrow a book from the shop and get the deposit back.
+- **[My books](features/library.md)** - Read paid online books and save a playlist.
+- **[Reviews](features/reviews.md)** - Give stars and write a review.
+- **[Dashboard](features/dashboard.md)** - See visitors, cart adds and sales as graphs.
+
 ## Checks by step
 
 - **1** - Ask Claude to use `design-review` on the catalogue, then `unslop` if it looks generic.

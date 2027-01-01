@@ -10,15 +10,19 @@ Cart Sheet and empty cart
 
 ## Data used
 
-Product IDs and quantities in React state, plus current catalogue data
+Product IDs and quantities in React state and saved in the browser, plus current catalogue data
 
 ## Rules
 
+Keep the cart after a refresh and empty it on log out.
+Tell the buyer when a saved book is no longer available.
 Combine repeated additions into one line.
 Use QuantityStepper for whole numbers from one to available stock.
 Provide a separate Remove button.
 Calculate the estimated total in paisa.
-TODO - Pick a short message for an empty cart.
+For an empty cart, say "Your cart is empty. Find a book you like."
+Allow one copy per rented book and one per online book, with no quantity control.
+Show rent and returnable deposit on separate lines. See [Rent](rent.md).
 
 ## Acceptance checklist
 

@@ -15,6 +15,8 @@ Signed-in user, products, orders, order_items and Khalti sandbox lookup
 ## Rules
 
 TODO - Choose the return page path.
+For rentals, work out rent and deposit on the server and follow [Rent](rent.md).
+Ask for a delivery address only when the order has a bought book.
 Use one Vercel function at /api/payment with start and verify actions.
 
 1. Verify the Supabase session on both actions and use its user ID.

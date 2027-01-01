@@ -6,7 +6,7 @@ Help buyers find an item and see its price.
 
 ## Screens
 
-Product grid and product details
+Home, Books (all books with filters) and product details
 
 ## Data used
 
@@ -14,7 +14,17 @@ Start with your own local list, then use the products table in step 4.
 
 ## Rules
 
-TODO - Choose three products and write a short description for each.
+Use the three books in [Context](../CONTEXT.md) with these descriptions.
+
+- Palpasa Café - A novel about an artist and the years of conflict in Nepal.
+- Karnali Blues - A novel about a son, his father and life in western Nepal.
+- Muna Madan - A much-loved poem about Madan, who leaves for Lhasa, and his wife Muna.
+
+Home shows the search, the latest book and trending books. Searching there opens the Books page.
+Books shows every book, with search by title or author, category, ways to read, in stock only and sorting.
+Keep the filters in the web address, so Back returns to the same list.
+Mark trending books with a label. On Home, do not list the latest book again under Trending.
+Show the ways to get each book in words, each with its price. Leave the buttons for [Rent](rent.md) and online reading until those steps.
 Use ProductCard and PriceTag.
 Show stock in words and hide inactive items.
 Keep the same layout when switching to Supabase.

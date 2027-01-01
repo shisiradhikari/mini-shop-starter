@@ -1,1 +1,1 @@
-TODO - Add your product editor and image upload here.
+Holds the admin panel: orders, books, online text, rentals, reviews and dashboard.

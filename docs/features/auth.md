@@ -18,7 +18,10 @@ Let guests browse and fill a cart.
 Ask them to sign in before payment.
 Let Supabase Auth handle passwords.
 Keep the cart during sign-in and clear private data on sign-out.
-TODO - Write a friendly sign-in message.
+Sign-in message: "Log in to pay, see your orders and read your online books. Your cart will stay as it is."
+Let customers reset a forgotten password by email.
+Empty the cart on sign-out. The playlist moves to the account at login, so it leaves the device too.
+In Supabase, add the shop's address followed by /account to Redirect URLs.
 
 ## Acceptance checklist
 
